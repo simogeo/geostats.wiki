@@ -6,5 +6,5 @@ Please, refer to the [readme](https://github.com/simogeo/geostats/blob/master/re
 ## Websites / applications using geostats
 
 * [Oskari project](http://oskari.org/) coordinated by the [National Land Survey of Finland](http://www.maanmittauslaitos.fi/en)
-* [IAAPA](http://www.iaapa.org/) for [visualizing economic impacts of amusement parks](http://www.azavea.com/blogs/newsletter/v8i4/visualizing-economic-impacts-of-amusement-parks/) by [Azavea](http://www.azavea.com)
+* [IAAPA](http://www.iaapa.org/) for [visualizing economic impacts of amusement parks](http://www.azavea.com/blogs/newsletter/v8i4/visualizing-economic-impacts-of-amusement-parks/) ([see also IAAPA webpage](http://www.iaapa.org/iaapa-foundation/economic-impact-study)) by [Azavea](http://www.azavea.com)
 * A [built density application](http://www.empreinte-urbaine.eu/mapping/opendataparis/densitebatie/) by [Empreinte Urbaine](http://www.empreinte-urbaine.eu)
