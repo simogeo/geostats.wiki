@@ -10,3 +10,4 @@ Please, refer to the [readme](https://github.com/simogeo/geostats/blob/master/re
 * [IAAPA](http://www.iaapa.org/) for [visualizing economic impacts of amusement parks](http://www.azavea.com/blogs/newsletter/v8i4/visualizing-economic-impacts-of-amusement-parks/) ([see also IAAPA webpage](http://www.iaapa.org/iaapa-foundation/economic-impact-study)) by [Azavea](http://www.azavea.com)
 * A [built density application](http://www.empreinte-urbaine.eu/mapping/opendataparis/densitebatie/) by [Empreinte Urbaine](http://www.empreinte-urbaine.eu).
 * [classyBrew](https://github.com/tannerjt/classybrew) by tannerjt
+* [World drug map](http://robertorocha.info/viz/world-drugs/world-drugs.html) by Roberto Rocha - see explanation [here](http://robertorocha.info/making-an-interactive-choropleth-map-with-jqvmap-and-geostats/).
