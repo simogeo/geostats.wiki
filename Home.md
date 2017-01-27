@@ -18,3 +18,4 @@ Please, refer to the [readme](https://github.com/simogeo/geostats/blob/master/re
 * https://github.com/Dataninja/confiscatibene-choropleth
 * [classyBrew](https://github.com/tannerjt/classybrew) by tannerjt
 * [World drug map](http://robertorocha.info/viz/world-drugs/world-drugs.html) by Roberto Rocha - see explanation [here](http://robertorocha.info/making-an-interactive-choropleth-map-with-jqvmap-and-geostats/).
+* [Géo-visualiseur pédagogique](http://mappemonde.mgm.fr/geovisu/119/) conçu par [Laurent Jégou](http://mappemonde.mgm.fr/author/ljegou/)
