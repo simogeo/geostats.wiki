@@ -9,6 +9,7 @@ Please, refer to the [readme](https://github.com/simogeo/geostats/blob/master/re
 * [Ungentry, Contributing to the policy discussion about gentrification and possible displacement](https://github.com/codeforboston/ungentry) See online : http://codeforboston.github.io/ungentry/
 * [Global Forest Watch fires](http://fires.globalforestwatch.org) by Global Forest Watch
 * [Socioscapes](https://github.com/moismailzai/socioscapes) project by [@moismailzai](https://github.com/moismailzai). Visible at http://app.socioscapes.com/
+* http://keplerjs.io/ - on [github](https://github.com/keplerjs), see also : https://medium.com/keplerjs/geostatistical-keplerjs-plugin-c7083a9318b4
 * [IAAPA](http://www.iaapa.org/) for [visualizing economic impacts of amusement parks](http://www.azavea.com/blogs/newsletter/v8i4/visualizing-economic-impacts-of-amusement-parks/) ([see also IAAPA webpage](http://www.iaapa.org/iaapa-foundation/economic-impact-study)) by [Azavea](http://www.azavea.com)
 * A [built density application](http://www.intermezzo-coop.eu/mapping/opendataparis/densitebatie/) by [Intermezzo](http://www.intermezzo-coop.eu).
 * Some D3 choropleth mapping implementations : https://github.com/neocarto/d3carto
