@@ -21,3 +21,6 @@ Please, refer to the [readme](https://github.com/simogeo/geostats/blob/master/re
 * [World drug map](http://robertorocha.info/viz/world-drugs/world-drugs.html) by Roberto Rocha - see explanation [here](http://robertorocha.info/making-an-interactive-choropleth-map-with-jqvmap-and-geostats/).
 * [Géo-visualiseur pédagogique](http://mappemonde.mgm.fr/geovisu/119/) conçu par [Laurent Jégou](http://mappemonde.mgm.fr/author/ljegou/)
 * [Magrit](http://magrit.cnrs.fr/), an online mapping application available at : https://github.com/riatelab/magrit
+* [geomapbr](http://paulofernando.mat.br/geomapbr/index.html)
+* [Geoweb-IAU](https://geoweb.iau-idf.fr/)
+* https://github.com/atolcd/pentaho-cde-atolcd-plugins
