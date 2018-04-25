@@ -24,3 +24,5 @@ Please, refer to the [readme](https://github.com/simogeo/geostats/blob/master/re
 * [geomapbr](http://paulofernando.mat.br/geomapbr/index.html)
 * [Geoweb-IAU](https://geoweb.iau-idf.fr/)
 * https://github.com/atolcd/pentaho-cde-atolcd-plugins
+* https://github.com/mejackreed/leaflet-solr-heatmap
+* https://github.com/cga-harvard/bop-ui
