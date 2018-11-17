@@ -26,3 +26,4 @@ Please, refer to the [readme](https://github.com/simogeo/geostats/blob/master/re
 * https://github.com/atolcd/pentaho-cde-atolcd-plugins
 * https://github.com/mejackreed/leaflet-solr-heatmap
 * https://github.com/cga-harvard/bop-ui
+* https://www.npmjs.com/package/geostats?activeTab=dependents
